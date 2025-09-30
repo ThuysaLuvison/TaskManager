@@ -1,10 +1,11 @@
 import "./style.css";
+import Lixeira from "../../assets/lixeira.png";
 
 function Home() {
   const tasks = [
     {
       id: 1,
-      title: "Estudar React",
+      title: "Estudar React.js",
     },
     {
       id: 2,
@@ -24,13 +25,13 @@ function Home() {
       </form>
 
       {tasks.map((task) => (
-        <div key={task.id}className="card">
+        <div key={task.id} className="card">
           <div>
-          <p>Title: {task.title}</p>
+            <p>Title: {task.title}</p>
           </div>
-          <button type="button">Done</button>
+          <button type="checkbox"></button>
           <button>
-           
+            <img src={Lixeira} alt="Lixeira" />
           </button>
         </div>
       ))}

@@ -1,0 +1,12 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+    font-family: "Truculenta", sans-serif;
+}
+
+body{
+min-width: 100vh;
+width: 100vw;
+background: linear-gradient(90deg, rgb(113, 106, 237) 0%, rgb(120, 120, 213) 35%, rgba(0,212,255,1) 100% );
+}
